@@ -75,10 +75,3 @@ This repository serves as a structured operations and administrative portfolio c
 * **14. Virtual Assistant (`ADMIN`):** Dependable everyday administrative support from email and scheduling to data entry and operational follow-through.
 
 </details>
-
----
-
-
-├── 12-project-and-operations-coordinator-va/
-├── 13-travel-planning/
-└── 14-virtual-assistant-general/
